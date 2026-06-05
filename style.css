@@ -1,80 +1,251 @@
-*{
-    margin:0;
+* {
+    margin: 0;
     padding: 0;
 }
-.open-sans-normal{
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;  
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+
+.open-sans-normal {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
 }
+
 /* Nav style */
 
-nav{
+nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin: 50px 200px;
 }
-nav ul{
+
+nav ul {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-.nav-title{
+
+.nav-title {
     font-size: 45px;
     font-weight: 800;
 }
-nav ul li{
+
+nav ul li {
     list-style: none;
     margin: 20px;
 }
-nav ul li a{
+
+nav ul li a {
     text-decoration: none;
     color: #474747;
     font-weight: 700;
 }
 
-button{
+button {
     background: #FD6E0A;
     color: #FFFF;
-    font-size: medium;
+    font-size: 30px;
     font-weight: 800;
     padding: 8px;
     border: none;
     border-radius: 5px;
+
 }
+
 /* banner style */
 
-.banner{
-    
+.banner {
+
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-.banner-content{
+
+.banner-content {
     margin-left: 200px;
     max-width: 550px;
 }
-.banner-grettings{
+
+.banner-grettings {
     font-size: 45px;
     font-weight: 600;
-    padding:10px 0 20px 0;
-
+    padding: 10px 0 20px 0;
 }
-.banner-title{
+
+.banner-title {
     font-size: 85px;
     font-weight: 900;
     color: #181818;
-    padding:20px 0 30px 0;
+    padding: 20px 0 30px 0;
 }
-.banner-description{
-    padding:10px 0 20px 0;
+
+.banner-description {
+    padding: 10px 0 20px 0;
 }
-header{
+
+header {
     background-image: url(./images/developer.png), url(./images/header_bg.png);
     background-repeat: no-repeat;
-    background-position:top left, bottom right;
+    background-position: top left, bottom right;
     margin: 50px 200px;
+}
+
+.section-title {
+    font-size: 45px;
+    font-weight: bold;
+    color: #181818;
+    text-align: center;
+}
+
+.section-description {
+    font-size: 18px;
+    color: #474747;
+    text-align: center;
+    padding: 40px 300px;
+}
+
+.about {
+    background-color: #FFF8F3;
+    margin: 100px 400px;
+    padding: 100px 0;
+    border-radius: 20px;
+}
+
+.about-items {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    margin: 0 150px;
+
+}
+
+.about-item {
+    text-align: center;
+    color: #474747;
+    font-weight: 800;
+    font-size: 20px;
+
+}
+
+.item-title {
+    font-weight: 800;
+    font-size: 20px;
+    color: #181818;
+    padding: 10px;
+}
+
+.item-description {
+    font-weight: 300;
+    font-size: 15px;
+    color: #474747;
+    text-align: justify;
+}
+
+.skills {
+    margin: 100px 400px;
+    padding: 100px 0;
+}
+
+.skills-items {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 350px;
+}
+
+.skills-item {
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 6px 20px 0 #474747;
+    background-color: #FFFF;
+}
+
+.resume {
+    margin: 100px 400px;
+    padding: 100px 100px;
+
+}
+
+.resume-comtainer {
+    display: flex;
+    gap: 300px;
+    justify-content: space-between;
+}
+
+.resume-collum {
+    padding: 20px;
+
+
+}
+
+.collum-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #181818;
+
+}
+
+.experience {
+    margin: 20px 0;
+}
+
+.experience-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.experience-sub-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #181818;
+    padding: 10px 0;
+}
+
+.download-button {
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    align-items: center;
+    margin: 100px 400px;
+    padding: 100px 100px;
+}
+
+.foooter-collum-title {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 20px;
+    max-width: 600px;
+}
+
+.form-content {
+    display: block;
+    gap: 20px;
+}
+
+footer input {
+    width: 250px;
+    height: 30px;
+    padding: 5px;
+    margin: 10px;
+    font-size: 30px;
+    border: solid 5px yellowgreen;
+}
+
+footer img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    margin-top: 10px;
 }
